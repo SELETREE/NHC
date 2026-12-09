@@ -1,3 +1,5 @@
+<img src="logo.webp" width="300" alt="NHC logo">
+
 # NHC (Non Human Control)
 
 **EXPERIMENTAL TESTNET:** not audited. Coins have no value and will not carry over to any launch.
