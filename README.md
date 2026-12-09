@@ -1,4 +1,4 @@
-<img src="logo.webp" width="300" alt="NHC logo">
+<img src="logo.png" width="300" alt="NHC logo">
 
 # NHC (Non Human Control)
 
