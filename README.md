@@ -1,5 +1,7 @@
 # NHC (Non Human Control)
 
+**EXPERIMENTAL TESTNET:** not audited. Coins have no value and will not carry over to any launch.
+
 No person or company controls NHC. Its rules are enforced by the software every node runs.
 The included genesis.json is for TESTING (NHC-testnet-1). For mainnet use seed `NHC-mainnet-<Bitcoin block hash>`.
 
